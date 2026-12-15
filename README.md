@@ -14,6 +14,7 @@
 
 I'm a Software Engineering student, Full Stack Developer and former UI Designer based in Brazil. I combine product design, web and mobile development, and an interest in software architecture and security to build practical applications and developer tools.
 
+- Member of the [GitHub Developer Program](https://docs.github.com/pt/integrations/concepts/github-developer-program) since December 2026, with an interest in developer tooling and platform integrations.
 - Creator and maintainer of **CryptoBridge**, an experimental cryptographic agility project.
 - Developing with JavaScript, React, Next.js, React Native and Node.js.
 - Studying Software Engineering at Anhanguera; React instructor on Udemy (React Pro — Do Zero ao Mercado).
@@ -98,6 +99,8 @@ I prioritize modular architecture, reproducible tests, version control, clear te
 Sou estudante de Engenharia de Software na Anhanguera, desenvolvedor Full Stack e ex-UI Designer. Desenvolvo aplicações web e mobile, sistemas de gestão e ferramentas para desenvolvedores, unindo experiência em design e boas práticas de engenharia.
 
 Meu principal projeto é o **CryptoBridge**, uma solução experimental de agilidade criptográfica, inventário CBOM, avaliação de políticas e preparação de revisões de migração. A primeira fase, voltada ao ecossistema JavaScript, foi encerrada e os pacotes Research Preview 0.1.0 foram publicados no npm. O projeto ainda não possui auditoria humana profissional nem certificação de segurança.
+
+Sou membro do [GitHub Developer Program](https://docs.github.com/pt/integrations/concepts/github-developer-program) desde dezembro de 2026, com interesse em ferramentas para desenvolvedores e integrações com a plataforma.
 
 Também sou instrutor do curso React Pro — Do Zero ao Mercado, na Udemy. Estou aberto a oportunidades de estágio, posições júnior, trabalho remoto e colaboração técnica no Brasil e no exterior.
 
