@@ -1,106 +1,112 @@
 <div align="center">
-  
-# 👋 Olá, eu sou o Saulo Pavanello!
 
-</div> 
+<img src="./profile-header.svg" width="920" alt="Saulo Pavanello — Software Engineering student, Full Stack Developer and creator of CryptoBridge">
 
-<div align="center">
-  
- [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=40&duration=4000&pause=1000&color=3683FF&center=true&vCenter=true&width=900&height=60&lines=Hello%2C+my+name+is+Saulo+Pavanello.;I'm+a+Full+Stack+Developer.;Welcome+to+my+profile!)](https://git.io/typing-svg)
- 
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-163352?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://www.saulopavanello.com.br)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saulopavanello/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mxsgamejps/)
 
-<div align="center">
-  
-## 💻 Sobre mim
+[English](#about-me) · [Português brasileiro](#sobre-mim)
 
 </div>
 
-🎨 **Ex-UI Designer** | Trago a precisão do design para o desenvolvimento de interfaces modernas e intuitivas.
+## About me
 
-🎓 **Software Engineering** | Graduando na Anhanguera, focando em arquitetura e boas práticas de engenharia.
+I'm a Software Engineering student, Full Stack Developer and former UI Designer based in Brazil. I combine product design, web and mobile development, and an interest in software architecture and security to build practical applications and developer tools.
 
-👨‍🏫 **React Instructor** | Instrutor na Udemy do curso **"React Pro - Do Zero ao Mercado"**, compartilhando conhecimento com a comunidade.
+- Creator and maintainer of **CryptoBridge**, an experimental cryptographic agility project.
+- Developing with JavaScript, React, Next.js, React Native and Node.js.
+- Studying Software Engineering at Anhanguera; React instructor on Udemy (React Pro — Do Zero ao Mercado).
+- Open to internships, junior developer positions, remote opportunities and technical collaboration.
 
-🛠️ **Full Stack Developer** | Desenvolvendo soluções robustas como o **Lume** (Fintech/ADHD) e sistemas de automação para E-commerce.
-
-📍 Localizado em **Dois Irmãos - RS, Brasil**.
-
-🇮🇹 Em processo de cidadania italiana, focado em expandir minha carreira no mercado europeu.
-
----
+## Flagship project
 
 <div align="center">
 
-### 🎓 Educação & Ensino
+<a href="https://cryptobridge001.vercel.app/"><img src="./featured.svg" width="920" alt="CryptoBridge — Cryptographic agility, Research Preview 0.1.0"></a>
 
-![Engenharia de Software](https://img.shields.io/badge/Engenharia_de_Software-Anhanguera-orange?style=for-the-badge&logo=googlescholar&logoColor=white)
-![Udemy](https://img.shields.io/badge/Udemy_Instructor-A435F0?style=for-the-badge&logo=udemy&logoColor=white)
-![React](https://img.shields.io/badge/React_Pro_Course-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+[![Toolkit on npm](https://img.shields.io/npm/v/cryptobridge-research?label=Toolkit%20npm&logo=npm)](https://www.npmjs.com/package/cryptobridge-research)
+[![Runtime on npm](https://img.shields.io/npm/v/cryptobridge-runtime-research?label=Runtime%20npm&logo=npm)](https://www.npmjs.com/package/cryptobridge-runtime-research)
+[![CI](https://github.com/MxSGameJPS/CryptoBridge/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/MxSGameJPS/CryptoBridge/actions)
+[![License](https://img.shields.io/badge/License-Apache--2.0-395879)](https://github.com/MxSGameJPS/CryptoBridge/blob/main/LICENSE)
 
-<br>
-
-📚 Atualmente cursando **Engenharia de Software** na Anhanguera.
-👨‍🏫 Instrutor do curso **"React Pro - Do Zero ao Mercado"** na Udemy.
+**[Official website & playground](https://cryptobridge001.vercel.app/) · [Source code](https://github.com/MxSGameJPS/CryptoBridge) · [Documentation](https://cryptobridge001.vercel.app/docs/index.html)**
 
 </div>
 
+CryptoBridge helps developers discover cryptographic operations and dependencies, evaluate versioned policies, produce CycloneDX CBOM inventories and prepare evidence-based migration reviews. Cryptographic execution relies on established native providers.
+
+The JavaScript ecosystem Research Preview (0.1.0) includes a CLI, an independent Node.js runtime, Web Crypto integration and optional local MCP tools. Phase 1 has been closed and the initial npm packages published. The release remains experimental: no professional human security audit or certification has been completed.
+
+## Selected projects
+
+| Project | What it does | Technologies |
+| --- | --- | --- |
+| [CryptoBridge](https://github.com/MxSGameJPS/CryptoBridge) | Cryptographic discovery, policy evaluation and migration review tools | JavaScript, Web Crypto, Node.js, MCP, CycloneDX |
+| [LeadFlow](https://github.com/MxSGameJPS/leadflow) | CRM and AI-assisted prospecting workflows | Next.js, Prisma, SQLite |
+| [CRM Family](https://github.com/MxSGameJPS/crmfamily-) | Multi-business management, inventory, point of sale and finance | Next.js, Supabase, PWA |
+| [Personal website](https://www.saulopavanello.com.br) | Professional portfolio and selected web experiences | Web development, UI design |
+
+Additional projects include Lume, a mobile financial organization concept, and interactive web experiences.
+
+## Technologies & tools
+
 <div align="center">
 
-## 🛠️ Projetos em Destaque
+**Web & mobile**
 
-![Projetos](./featured.svg)
-
-</div>
-
----
-
-<div align="center">
-  
-## 🚀 Tecnologias e Ferramentas
-
-### 🔹 Front-end (Web & Mobile)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![CSS Modules](https://img.shields.io/badge/CSS_Modules-264DE4?style=for-the-badge&logo=css&logoColor=white)
 
-### 🔹 Back-end
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+**Backend & data**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-252525?style=for-the-badge&logo=express&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-187A57?style=for-the-badge&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-### 🎮 Game Development
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-FFFFFF?style=for-the-badge&logo=unity&logoColor=black)
+**Engineering & design**
 
-### 🔹 Ferramentas & Design
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![VsCode](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-242424?style=for-the-badge&logo=figma&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-111111?style=for-the-badge&logo=vercel&logoColor=white)
 
 </div>
-<br>
+
+Additional experience: C# and Unity. Current research interests: cryptographic agility, secure software development, developer tooling and automated quality assurance.
+
+## Engineering practices
 
 <div align="center">
 
-### 📊 Minha Telemetria
-
-<img src="https://raw.githubusercontent.com/MxSGameJPS/MxSGameJPS/main/telemetry.svg" width="850">
+<img src="./telemetry.svg" width="920" alt="Engineering practices: architecture, testing, continuous integration and documentation">
 
 </div>
+
+I prioritize modular architecture, reproducible tests, version control, clear technical documentation, and explicit security boundaries. For evidence of current activity, use the native GitHub contribution graph below this README and the linked project repositories.
+
+## Sobre mim
+
+Sou estudante de Engenharia de Software na Anhanguera, desenvolvedor Full Stack e ex-UI Designer. Desenvolvo aplicações web e mobile, sistemas de gestão e ferramentas para desenvolvedores, unindo experiência em design e boas práticas de engenharia.
+
+Meu principal projeto é o **CryptoBridge**, uma solução experimental de agilidade criptográfica, inventário CBOM, avaliação de políticas e preparação de revisões de migração. A primeira fase, voltada ao ecossistema JavaScript, foi encerrada e os pacotes Research Preview 0.1.0 foram publicados no npm. O projeto ainda não possui auditoria humana profissional nem certificação de segurança.
+
+Também sou instrutor do curso React Pro — Do Zero ao Mercado, na Udemy. Estou aberto a oportunidades de estágio, posições júnior, trabalho remoto e colaboração técnica no Brasil e no exterior.
+
+---
 
 <div align="center">
-  
-## 🌎 Conecte-se comigo  
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saulopavanello/) 
-[![Portfólio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=web&logoColor=white)](https://www.saulopavanello.com.br)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/mxsgamejps/)
+**Building software with purpose, precision and responsibility.**
+
+[Portfolio](https://www.saulopavanello.com.br) · [LinkedIn](https://www.linkedin.com/in/saulopavanello/) · [CryptoBridge](https://cryptobridge001.vercel.app/)
 
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=21509c&section=footer">

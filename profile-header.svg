@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="220" viewBox="0 0 920 220" role="img" aria-labelledby="title description">
+<title id="title">Saulo Pavanello — Software Engineering</title>
+<desc id="description">Full stack development, software engineering and creator of CryptoBridge.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101d30"/><stop offset="1" stop-color="#08111e"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#243b55" stroke-opacity=".45"/></pattern>
+  <linearGradient id="accent"><stop stop-color="#4095f5"/><stop offset="1" stop-color="#64d7d1"/></linearGradient>
+</defs>
+<style>
+  .signal { animation: signal 5s ease-in-out infinite; }
+  @keyframes signal { 0%,100% { opacity:.45 } 50% { opacity:1 } }
+  @media (prefers-reduced-motion: reduce) { .signal { animation:none } }
+</style>
+<rect x="1" y="1" width="918" height="218" rx="14" fill="url(#bg)" stroke="#395879"/>
+<rect x="1" y="1" width="918" height="218" rx="14" fill="url(#grid)"/>
+<g fill="none" stroke="#4b8cc5" stroke-width="1.5" opacity=".65">
+<path d="M20 44H104L127 67H197M20 180H98L126 152H183M900 44H816L793 67H723M900 180H822L794 152H737"/>
+<path d="M20 32H74M846 32H900M20 192H74M846 192H900"/>
+</g>
+<g class="signal" fill="#64d7d1"><circle cx="197" cy="67" r="4"/><circle cx="183" cy="152" r="4"/><circle cx="723" cy="67" r="4"/><circle cx="737" cy="152" r="4"/></g>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+<text x="460" y="38" fill="#85c7ff" font-size="12" font-weight="700" letter-spacing="4">BUILD  ·  ENGINEER  ·  SECURE</text>
+<text x="460" y="99" fill="#f1f6ff" font-size="49" font-weight="700">Saulo Pavanello</text>
+<text x="460" y="130" fill="#d2e1ef" font-size="19">Software Engineering Student | Full Stack Developer</text>
+<text x="460" y="163" fill="#79d6e6" font-size="19" font-weight="700">Creator of CryptoBridge</text>
+<text x="460" y="197" fill="#a9bdd4" font-size="12" letter-spacing="2">BRAZIL  /  OPEN TO REMOTE OPPORTUNITIES</text>
+</g>
+<rect x="374" y="176" width="172" height="2" rx="1" fill="url(#accent)"/>
+</svg>
