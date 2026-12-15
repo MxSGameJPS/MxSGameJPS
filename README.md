@@ -23,7 +23,7 @@ I'm a Software Engineering student, Full Stack Developer and former UI Designer 
 
 <div align="center">
 
-<a href="https://cryptobridge001.vercel.app/"><img src="./featured.svg" width="920" alt="CryptoBridge — Cryptographic agility, Research Preview 0.1.0"></a>
+<a href="https://cryptobridge001.vercel.app/"><img src="./cryptobridge-feature.svg" width="920" alt="CryptoBridge — Cryptographic agility, Research Preview 0.1.0"></a>
 
 [![Toolkit on npm](https://img.shields.io/npm/v/cryptobridge-research?label=Toolkit%20npm&logo=npm)](https://www.npmjs.com/package/cryptobridge-research)
 [![Runtime on npm](https://img.shields.io/npm/v/cryptobridge-runtime-research?label=Runtime%20npm&logo=npm)](https://www.npmjs.com/package/cryptobridge-runtime-research)
@@ -87,7 +87,7 @@ Additional experience: C# and Unity. Current research interests: cryptographic a
 
 <div align="center">
 
-<img src="./telemetry.svg" width="920" alt="Engineering practices: architecture, testing, continuous integration and documentation">
+<img src="./engineering-practices.svg" width="920" alt="Engineering practices: architecture, testing, continuous integration and documentation">
 
 </div>
 
